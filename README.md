@@ -1,0 +1,1 @@
+# Manipula-o-e-escopo-de-Vari-veis
